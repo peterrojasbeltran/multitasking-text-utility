@@ -1,0 +1,2 @@
+[console_scripts]
+mtu = multitasking_text_utility.app:main
